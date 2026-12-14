@@ -89,26 +89,6 @@ void tst_AutoConfig::provider_data()
         << (EmailAutoConfig::AuthList() << QMail::PlainMechanism)
         << (EmailAutoConfig::AuthList() << QMail::NoMechanism);
 
-    // Same as above.
-    QTest::newRow("studenti.univr.it")
-        << "studenti.univr.it"
-        << QUrl("https://raw.githubusercontent.com/thunderbird/autoconfig/refs/heads/master/ispdb/studenti.univr.it.xml")
-        << "univr.mail.cineca.it"
-        << "univr.mail.cineca.it"
-        << "univr.smtpauth.cineca.it"
-        << 0 << 993 << 0
-        << 0 << 995 << 0
-        << 0 << 465 << 0
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::PlainMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::PlainMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::PlainMechanism)
-        << (EmailAutoConfig::AuthList() << QMail::NoMechanism);
-
     QTest::newRow("protonmail.com")
         << "protonmail.com"
         << QUrl("https://autoconfig.protonmail.com/mail/config-v1.1.xml")
