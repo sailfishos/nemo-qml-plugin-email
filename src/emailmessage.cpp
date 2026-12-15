@@ -1688,7 +1688,8 @@ EmailMessage::CryptoProtocol EmailMessage::cryptoProtocolForKey(const QString &p
                              // like a sailfish-secret based QMF plugin.
 
     // These are QMF plugin names.
-    if (pluginName.compare("libgpgme.so") == 0) {
+    if (pluginName.compare("libgpgme.so") == 0
+        || pluginName.compare("librnp.so") == 0) {
         return EmailMessage::OpenPGP;
     } else if (pluginName.compare("libsmime.so") == 0) {
         return EmailMessage::SecureMIME;
